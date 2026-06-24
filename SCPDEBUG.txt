@@ -1,0 +1,27 @@
+Debug file SCPDEBUG.txt <SCPDEBUGc.txt> <SCPDEBUG.TXT> opened Thu May 28 02:58:43 2026
+Begin - SCP Driver DLL (64-bit) version 4.7.1.40
+11923.084 Multiple Threaded scpd_new DLL in use 
+11923.084 WSAStartup ok
+11923.086 RNG_X931A24 Initialized
+11923.086 1, enCcSystem: 011 512 512 0 0 1
+11923.086 1, enCcCreateChannel: 0012 1 7 3001 0 3000 0 "" 0
+11923.090 listen(lsock) created socket=1640 on port 3001
+11923.090 Listen Successful, port: 3001
+Debug file SCPDEBUG.txt <SCPDEBUGc.txt> <SCPDEBUG.TXT> opened Thu May 28 03:03:49 2026
+Begin - SCP Driver DLL (64-bit) version 4.7.1.40
+12229.032 Multiple Threaded scpd_new DLL in use 
+12229.032 WSAStartup ok
+12229.035 RNG_X931A24 Initialized
+12229.035 1, enCcSystem: 011 512 512 0 0 1
+12229.035 1, enCcCreateChannel: 0012 1 7 3001 0 3000 0 "" 0
+12229.039 listen(lsock) created socket=1644 on port 3001
+12229.039 Listen Successful, port: 3001
+Debug file SCPDEBUG.txt <SCPDEBUGc.txt> <SCPDEBUG.TXT> opened Thu May 28 03:07:15 2026
+Begin - SCP Driver DLL (64-bit) version 4.7.1.40
+12435.010 Multiple Threaded scpd_new DLL in use 
+12435.010 WSAStartup ok
+12435.012 RNG_X931A24 Initialized
+12435.012 1, enCcSystem: 011 512 512 0 0 1
+12435.012 1, enCcCreateChannel: 0012 1 7 3001 0 3000 0 "" 0
+12435.015 listen(lsock) created socket=1644 on port 3001
+12435.015 Listen Successful, port: 3001
